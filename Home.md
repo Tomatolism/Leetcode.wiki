@@ -1,0 +1,22 @@
+Welcome to the Leetcode wiki!
+
+# Schedule
+## Phase 1 
+
+## Phase 
+Follow Grind 169
+mindset:
+- Check answer directly in this step. 
+- Study knowledge of data structure and algorithm.
+- Learn directly from answer code. 
+- Don't waste too much time on debug (give up if it takes more than 5mins).
+- Do the same topic 
+- 
+
+
+# reference
+[Grind 169 questions](https://www.techinterviewhandbook.org/grind75?hours=10&weeks=15)
+[0到100的軟體工程師面試之路 (The path of software engineer interviews from 0 to 100)](https://ithelp.ithome.com.tw/m/users/20152262/ironman/5615)
+[演算法學習之-Leetcode-破關總指南（一）](https://medium.com/appworks-school/演算法學習之-leetcode-破關總指南-一-873b3fb65152)
+
+[coding-interview-university by jwasham](https://github.com/jwasham/coding-interview-university/blob/main/translations/README-cn.md)
