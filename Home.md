@@ -1,17 +1,15 @@
 Welcome to the Leetcode wiki!
 
 # Schedule
-## Phase 1 
-
-## Phase 
+## Phase 1
 Follow Grind 169
 mindset:
 - Check answer directly in this step. 
 - Study knowledge of data structure and algorithm.
 - Learn directly from answer code. 
 - Don't waste too much time on debug (give up if it takes more than 5mins).
-- Do the same topic 
-- 
+- Do the same topic at time same time
+- Amid to achieve AC(Accepted Code) in first submit
 
 
 # reference
