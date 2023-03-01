@@ -11,7 +11,9 @@ mindset:
 - Do the same topic at time same time
 - Amid to achieve AC(Accepted Code) in first submit
 
+#Algorithm
 
+[[Youtube] Graph data structure4. Dijkstra’s algorithm](https://youtu.be/pVfj6mxhdMw)
 # reference
 [Grind 169 questions](https://www.techinterviewhandbook.org/grind75?hours=10&weeks=15)
 
