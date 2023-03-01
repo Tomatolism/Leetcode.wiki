@@ -23,3 +23,6 @@ mindset:
 [演算法學習之-Leetcode-破關總指南（一）](https://medium.com/appworks-school/演算法學習之-leetcode-破關總指南-一-873b3fb65152)
 
 [coding-interview-university by jwasham](https://github.com/jwasham/coding-interview-university/blob/main/translations/README-cn.md)
+
+
+[LeetCode难题代码和算法要点分析](https://github.com/wisdompeak/LeetCode)
